@@ -3,7 +3,9 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 python3 generate.py "$@"
-git add -A site generate.py README.md update.sh .gitignore 2>/dev/null || true
+# docs/ is a mirror of site/ so GitHub Pages (which only serves / or /docs) can preview it
+rm -rf docs && mkdir docs && cp site/* docs/
+git add -A site docs generate.py README.md update.sh .gitignore 2>/dev/null || true
 if git diff --cached --quiet; then
   echo "No changes in site output; nothing to commit."
   exit 0

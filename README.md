@@ -18,3 +18,5 @@ Python 3.9+ standard library only.
 ## Inputs
 `gym-sessions.md`, `body-comp.md`, `supplies.md`. Only numbers are published; free-text notes are never copied.
 The generator refuses to write output if a blocked word appears in it.
+
+`docs/` is an identical mirror of `site/` (GitHub Pages can only serve `/` or `/docs`). Preview: https://waynestuckart.github.io/health-site/
