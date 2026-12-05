@@ -1082,6 +1082,17 @@
       "avg_hr": 116,
       "max_hr": 143,
       "end_date": null
+    },
+    {
+      "date": "2026-12-05",
+      "status": "rest",
+      "start": null,
+      "duration_s": null,
+      "duration_approx": false,
+      "calories": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "end_date": null
     }
   ],
   "body_scans": [
@@ -1251,6 +1262,42 @@
         "torso": 34.0,
         "ll": 9.3,
         "rl": 9.3
+      }
+    },
+    {
+      "datetime": "2026-12-05T15:02:00",
+      "weight": 241.6,
+      "bmi": 31.3,
+      "score": 79,
+      "body_fat_pct": 26.1,
+      "fat_mass": 63.1,
+      "subcutaneous_fat_pct": 18.7,
+      "visceral_fat": 11,
+      "muscle_mass": 166.7,
+      "muscle_mass_pct": 69.0,
+      "skeletal_muscle_lb": 103.4,
+      "skeletal_muscle_pct": 42.8,
+      "lean_mass": 178.6,
+      "bone_mass": 11.9,
+      "water_pct": 54.2,
+      "water_lb": 131.0,
+      "protein_pct": 14.8,
+      "protein_lb": 35.8,
+      "metabolic_age": 55,
+      "bmr": 2119,
+      "seg_muscle": {
+        "la": 10.8,
+        "ra": 10.8,
+        "torso": 78.0,
+        "ll": 30.0,
+        "rl": 30.0
+      },
+      "seg_fat": {
+        "la": 4.0,
+        "ra": 4.0,
+        "torso": 34.4,
+        "ll": 9.5,
+        "rl": 9.5
       }
     }
   ],
