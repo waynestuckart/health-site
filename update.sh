@@ -2,6 +2,7 @@
 # Regenerate the site from the log files; commit + push only if the output changed.
 set -euo pipefail
 cd "$(dirname "$0")"
+git config credential.helper >/dev/null || git config credential.helper "!gh auth git-credential"
 python3 generate.py "$@"
 # docs/ is a mirror of site/ so GitHub Pages (which only serves / or /docs) can preview it
 rm -rf docs && mkdir docs && cp site/* docs/
