@@ -18,7 +18,7 @@ TZ = ZoneInfo("America/Chicago")
 # Safety net: the build fails if any of these show up in the output.
 # Stored reversed so this file itself stays free of the words.
 _BLOCK_REV = ["ezyw", "gnirocS tcejorP", "ateb", "ivalP", "elozarpemo", "lolidevrac",
-              "natrasol", "yregrus", "legnA", "daD"]
+              "natrasol", "yregrus", "legnA", "daD", "enosinderp", "kcab"]
 BLOCKED = [w[::-1] for w in _BLOCK_REV]
 
 DASH = "—"
