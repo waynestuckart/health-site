@@ -1,6 +1,6 @@
 {
   "title": "Wayne's Health & Fitness",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "timezone": "America/Chicago",
   "weekly_goal": 4,
   "current_week": {
@@ -1123,6 +1123,17 @@
       "avg_hr": null,
       "max_hr": null,
       "end_date": null
+    },
+    {
+      "date": "2026-12-08",
+      "status": "rest",
+      "start": null,
+      "duration_s": null,
+      "duration_approx": false,
+      "calories": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "end_date": null
     }
   ],
   "body_scans": [
@@ -1328,6 +1339,42 @@
         "torso": 34.4,
         "ll": 9.5,
         "rl": 9.5
+      }
+    },
+    {
+      "datetime": "2026-12-08T06:22:00",
+      "weight": 239.2,
+      "bmi": 31.0,
+      "score": 80,
+      "body_fat_pct": 25.7,
+      "fat_mass": 61.5,
+      "subcutaneous_fat_pct": 18.4,
+      "visceral_fat": 11,
+      "muscle_mass": 166.0,
+      "muscle_mass_pct": 69.4,
+      "skeletal_muscle_lb": 103.0,
+      "skeletal_muscle_pct": 43.0,
+      "lean_mass": 177.7,
+      "bone_mass": 11.9,
+      "water_pct": 54.5,
+      "water_lb": 130.4,
+      "protein_pct": 14.9,
+      "protein_lb": 35.6,
+      "metabolic_age": 55,
+      "bmr": 2110,
+      "seg_muscle": {
+        "la": 10.6,
+        "ra": 10.8,
+        "torso": 77.6,
+        "ll": 29.8,
+        "rl": 29.8
+      },
+      "seg_fat": {
+        "la": null,
+        "ra": null,
+        "torso": null,
+        "ll": null,
+        "rl": null
       }
     }
   ],

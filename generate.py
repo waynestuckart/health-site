@@ -505,7 +505,7 @@ def build(logs_dir, out_dir, now=None):
                    bc("Visceral fat", "visceral_fat", "{:.0f}", "c2") + bc("BMR (kcal)", "bmr", "{:.0f}", "c1"))
 
     def seg_panel(title, key, scans_):
-        sc = next((s for s in reversed(scans_) if s[key]), None)
+        sc = next((s for s in reversed(scans_) if s[key] and any(x is not None for x in s[key].values())), None)
         if not sc:
             return ""
         d = sc[key]
