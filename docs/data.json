@@ -1144,6 +1144,50 @@
       "end_date": null
     },
     {
+      "date": "2026-12-09",
+      "status": "rest",
+      "start": null,
+      "duration_s": null,
+      "duration_approx": false,
+      "calories": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "end_date": null
+    },
+    {
+      "date": "2026-12-10",
+      "status": "rest",
+      "start": null,
+      "duration_s": null,
+      "duration_approx": false,
+      "calories": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "end_date": null
+    },
+    {
+      "date": "2026-12-11",
+      "status": "rest",
+      "start": null,
+      "duration_s": null,
+      "duration_approx": false,
+      "calories": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "end_date": null
+    },
+    {
+      "date": "2026-12-12",
+      "status": "rest",
+      "start": null,
+      "duration_s": null,
+      "duration_approx": false,
+      "calories": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "end_date": null
+    },
+    {
       "date": "2026-12-13",
       "status": "gym",
       "start": "12:36 PM",
@@ -1411,7 +1455,7 @@
       "datetime": "2026-12-15T19:42:00",
       "weight": 243.2,
       "bmi": 31.5,
-      "score": null,
+      "score": 74,
       "body_fat_pct": 26.5,
       "fat_mass": 64.4,
       "subcutaneous_fat_pct": 18.9,
@@ -1461,6 +1505,6 @@
       "Whey protein powder": "Dec 22–24, 2026",
       "Multivitamin": "late January 2027"
     },
-    "updated": "2026-11-27"
+    "updated": "2026-12-15"
   }
 }

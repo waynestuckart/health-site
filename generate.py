@@ -202,7 +202,7 @@ def parse_body(path):
             datetime=dt.datetime.combine(date, tm), 
             weight=first(r"(?<![\w/])Weight:?\s*([\d.]+)\s*lb", t),
             bmi=first(r"BMI:?\s*([\d.]+)", t),
-            score=first(r"Body Index Score:?\s*(\d+)", t),
+            score=first(r"Body Index Score:?\s*(\d+)", t) or first(r"Muscle Protection Score:?\s*(\d+)", t),
             body_fat_pct=first(r"Body Fat:?\s*([\d.]+)%", t),
             fat_mass=fat_mass,
             subcutaneous_fat_pct=first(r"Subcutaneous Fat:?\s*([\d.]+)%", t),
