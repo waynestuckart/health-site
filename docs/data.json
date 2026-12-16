@@ -1,12 +1,12 @@
 {
   "title": "Wayne's Health & Fitness",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "timezone": "America/Chicago",
   "weekly_goal": 4,
   "current_week": {
     "start": "2026-12-13",
     "end": "2026-12-19",
-    "gym_days": 0,
+    "gym_days": 2,
     "goal": 4
   },
   "weeks": [
@@ -157,10 +157,10 @@
     {
       "start": "2026-12-13",
       "end": "2026-12-19",
-      "sessions": 0,
-      "has_log_rows": false,
-      "minutes": 0,
-      "calories": 0
+      "sessions": 2,
+      "has_log_rows": true,
+      "minutes": 235,
+      "calories": 1789
     }
   ],
   "workouts": [
@@ -1142,6 +1142,28 @@
       "avg_hr": null,
       "max_hr": null,
       "end_date": null
+    },
+    {
+      "date": "2026-12-13",
+      "status": "gym",
+      "start": "12:36 PM",
+      "duration_s": 6184,
+      "duration_approx": false,
+      "calories": 779,
+      "avg_hr": 113,
+      "max_hr": 138,
+      "end_date": null
+    },
+    {
+      "date": "2026-12-15",
+      "status": "gym",
+      "start": "4:34 PM",
+      "duration_s": 7910,
+      "duration_approx": false,
+      "calories": 1010,
+      "avg_hr": 118,
+      "max_hr": 143,
+      "end_date": null
     }
   ],
   "body_scans": [
@@ -1383,6 +1405,42 @@
         "torso": null,
         "ll": null,
         "rl": null
+      }
+    },
+    {
+      "datetime": "2026-12-15T19:42:00",
+      "weight": 243.2,
+      "bmi": 31.5,
+      "score": null,
+      "body_fat_pct": 26.5,
+      "fat_mass": 64.4,
+      "subcutaneous_fat_pct": 18.9,
+      "visceral_fat": 11,
+      "muscle_mass": 166.9,
+      "muscle_mass_pct": 68.6,
+      "skeletal_muscle_lb": 103.6,
+      "skeletal_muscle_pct": 42.6,
+      "lean_mass": 178.8,
+      "bone_mass": 11.9,
+      "water_pct": 53.9,
+      "water_lb": 131.1,
+      "protein_pct": 14.7,
+      "protein_lb": 35.7,
+      "metabolic_age": 55,
+      "bmr": 2121,
+      "seg_muscle": {
+        "la": 10.8,
+        "ra": 10.8,
+        "torso": 78.0,
+        "ll": 30.0,
+        "rl": 30.0
+      },
+      "seg_fat": {
+        "la": 4.2,
+        "ra": 4.0,
+        "torso": 35.3,
+        "ll": 9.7,
+        "rl": 9.7
       }
     }
   ],
