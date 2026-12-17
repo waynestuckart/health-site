@@ -1224,6 +1224,7 @@
   "body_scans": [
     {
       "datetime": "2026-11-27T15:11:00",
+      "has_time": true,
       "weight": 243.6,
       "bmi": 31.6,
       "score": 82,
@@ -1254,6 +1255,7 @@
     },
     {
       "datetime": "2026-11-29T09:55:00",
+      "has_time": true,
       "weight": 247.8,
       "bmi": 32.1,
       "score": null,
@@ -1290,6 +1292,7 @@
     },
     {
       "datetime": "2026-11-30T19:03:00",
+      "has_time": true,
       "weight": 242.9,
       "bmi": 31.5,
       "score": 79,
@@ -1320,6 +1323,7 @@
     },
     {
       "datetime": "2026-12-02T18:55:00",
+      "has_time": true,
       "weight": 244.7,
       "bmi": 31.7,
       "score": 78,
@@ -1356,6 +1360,7 @@
     },
     {
       "datetime": "2026-12-03T20:45:00",
+      "has_time": true,
       "weight": 241.2,
       "bmi": 31.3,
       "score": 80,
@@ -1392,6 +1397,7 @@
     },
     {
       "datetime": "2026-12-05T15:02:00",
+      "has_time": true,
       "weight": 241.6,
       "bmi": 31.3,
       "score": 79,
@@ -1428,6 +1434,7 @@
     },
     {
       "datetime": "2026-12-08T06:22:00",
+      "has_time": true,
       "weight": 239.2,
       "bmi": 31.0,
       "score": 80,
@@ -1464,6 +1471,7 @@
     },
     {
       "datetime": "2026-12-15T19:42:00",
+      "has_time": true,
       "weight": 243.2,
       "bmi": 31.5,
       "score": 74,
@@ -1494,6 +1502,43 @@
         "la": 4.2,
         "ra": 4.0,
         "torso": 35.3,
+        "ll": 9.7,
+        "rl": 9.7
+      }
+    },
+    {
+      "datetime": "2026-12-16T12:00:00",
+      "has_time": false,
+      "weight": 244.5,
+      "bmi": 31.7,
+      "score": 79,
+      "body_fat_pct": 26.5,
+      "fat_mass": 64.8,
+      "subcutaneous_fat_pct": 18.9,
+      "visceral_fat": 11,
+      "muscle_mass": 167.8,
+      "muscle_mass_pct": 68.6,
+      "skeletal_muscle_lb": 104.1,
+      "skeletal_muscle_pct": 42.6,
+      "lean_mass": 179.7,
+      "bone_mass": 12.1,
+      "water_pct": 53.9,
+      "water_lb": 131.8,
+      "protein_pct": 14.7,
+      "protein_lb": 35.9,
+      "metabolic_age": 55,
+      "bmr": 2130,
+      "seg_muscle": {
+        "la": 10.8,
+        "ra": 10.8,
+        "torso": 78.5,
+        "ll": 30.2,
+        "rl": 30.2
+      },
+      "seg_fat": {
+        "la": 4.2,
+        "ra": 4.0,
+        "torso": 35.5,
         "ll": 9.7,
         "rl": 9.7
       }

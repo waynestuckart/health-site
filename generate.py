@@ -178,14 +178,19 @@ def parse_body(path):
     scans = []
     for part in parts:
         head, _, body = part.partition("\n")
+        has_time = True
         m = re.match(r"(\d{4})-(\d{2})-(\d{2})\s*·\s*(\d{1,2}:\d{2} [AP]M)", head)
         if m:
             date = dt.date(int(m[1]), int(m[2]), int(m[3])); tm = parse_time(m[4])
         else:
             m = re.search(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4}), (\d{1,2}:\d{2} [AP]M)", head)
-            if not m:
-                continue
-            date = dt.date(int(m[3]), MONTHS[m[1]], int(m[2])); tm = parse_time(m[4])
+            if m:
+                date = dt.date(int(m[3]), MONTHS[m[1]], int(m[2])); tm = parse_time(m[4])
+            else:
+                m = re.search(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4})", head)
+                if not m:
+                    continue
+                date = dt.date(int(m[3]), MONTHS[m[1]], int(m[2])); tm = dt.time(12, 0); has_time = False
         lines = [l for l in body.splitlines() if l.strip()
                  and not l.strip().lower().startswith(SKIP_PREFIX)]
         t = "\n".join(lines)
@@ -199,7 +204,8 @@ def parse_body(path):
         if mm_pct is None:
             mm_pct = first(r"muscle mass%\s*([\d.]+)%", t)
         scans.append(dict(
-            datetime=dt.datetime.combine(date, tm), 
+            datetime=dt.datetime.combine(date, tm),
+            has_time=has_time,
             weight=first(r"(?<![\w/])Weight:?\s*([\d.]+)\s*lb", t),
             bmi=first(r"BMI:?\s*([\d.]+)", t),
             score=first(r"Body Index Score:?\s*(\d+)", t) or first(r"Muscle Protection Score:?\s*(\d+)", t),
@@ -492,7 +498,7 @@ def build(logs_dir, out_dir, now=None):
         card("Body water", "water_pct", "%", 1, None)
         card("Protein", "protein_pct", "%", 1, None)
         card("Bone mass", "bone_mass", " lb", 1, None)
-    latest_lbl = f'{long_date(latest["datetime"].date())}, {latest["datetime"].strftime("%-I:%M %p")}' if latest else ""
+    latest_lbl = (f'{long_date(latest["datetime"].date())}, {latest["datetime"].strftime("%-I:%M %p")}' if latest.get("has_time", True) else long_date(latest["datetime"].date())) if latest else ""
 
     slabels = [f'{s["datetime"].month}/{s["datetime"].day}' for s in scans]
     sx = [s["datetime"].timestamp() / 86400 for s in scans]
@@ -525,7 +531,7 @@ def build(logs_dir, out_dir, now=None):
     brs = []
     for s in reversed(scans):
         brs.append("<tr>" + "".join(f"<td>{c}</td>" for c in [
-            f'{s["datetime"]:%Y-%m-%d} {s["datetime"].strftime("%-I:%M %p")}',
+            f'{s["datetime"]:%Y-%m-%d} {s["datetime"].strftime("%-I:%M %p")}' if s.get("has_time", True) else f'{s["datetime"]:%Y-%m-%d}',
             f1(s["weight"]), f1(s["bmi"]), f1(s["score"], 0), f1(s["body_fat_pct"]), f1(s["fat_mass"]),
             f1(s["muscle_mass"]), f1(s["skeletal_muscle_lb"]), f1(s["skeletal_muscle_pct"]), f1(s["lean_mass"]),
             f1(s["subcutaneous_fat_pct"]), f1(s["visceral_fat"], 0), f1(s["metabolic_age"], 0), f1(s["bmr"], 0),
