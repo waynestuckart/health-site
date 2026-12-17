@@ -1,12 +1,12 @@
 {
   "title": "Wayne's Health & Fitness",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "timezone": "America/Chicago",
   "weekly_goal": 4,
   "current_week": {
     "start": "2026-12-13",
     "end": "2026-12-19",
-    "gym_days": 2,
+    "gym_days": 3,
     "goal": 4
   },
   "weeks": [
@@ -157,9 +157,9 @@
     {
       "start": "2026-12-13",
       "end": "2026-12-19",
-      "sessions": 2,
+      "sessions": 3,
       "has_log_rows": true,
-      "minutes": 235,
+      "minutes": 325,
       "calories": 1789
     }
   ],
@@ -1207,6 +1207,17 @@
       "calories": 1010,
       "avg_hr": 118,
       "max_hr": 143,
+      "end_date": null
+    },
+    {
+      "date": "2026-12-16",
+      "status": "gym",
+      "start": "4:38 PM",
+      "duration_s": 5400,
+      "duration_approx": false,
+      "calories": null,
+      "avg_hr": null,
+      "max_hr": 137,
       "end_date": null
     }
   ],
