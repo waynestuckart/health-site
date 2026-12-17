@@ -1542,6 +1542,43 @@
         "ll": 9.7,
         "rl": 9.7
       }
+    },
+    {
+      "datetime": "2026-12-17T16:45:00",
+      "has_time": true,
+      "weight": 246.0,
+      "bmi": 31.9,
+      "score": 78,
+      "body_fat_pct": 26.9,
+      "fat_mass": 66.1,
+      "subcutaneous_fat_pct": 19.2,
+      "visceral_fat": 12,
+      "muscle_mass": 167.8,
+      "muscle_mass_pct": 68.2,
+      "skeletal_muscle_lb": 104.1,
+      "skeletal_muscle_pct": 42.3,
+      "lean_mass": 179.9,
+      "bone_mass": 12.1,
+      "water_pct": 53.6,
+      "water_lb": 131.9,
+      "protein_pct": 14.6,
+      "protein_lb": 35.9,
+      "metabolic_age": 55,
+      "bmr": 2132,
+      "seg_muscle": {
+        "la": 10.8,
+        "ra": 10.8,
+        "torso": 78.7,
+        "ll": 30.2,
+        "rl": 30.2
+      },
+      "seg_fat": {
+        "la": 4.2,
+        "ra": 4.2,
+        "torso": 36.2,
+        "ll": 9.9,
+        "rl": 9.9
+      }
     }
   ],
   "supplies": {
